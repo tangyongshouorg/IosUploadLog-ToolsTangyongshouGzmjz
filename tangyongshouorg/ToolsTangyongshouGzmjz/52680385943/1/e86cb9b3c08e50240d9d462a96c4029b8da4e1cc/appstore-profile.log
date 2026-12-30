@@ -1,0 +1,5 @@
+Bundle ID 资源匹配：com.planner.floor.ridge -> 4F8MTG4N27
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.planner.floor.ridge profile=appstore-com.planner.floor.ridge-20261230043759587 [id=Q8TZPU665P] uuid=0870ace0-16b8-44e5-9876-4f9a6bfb22ca
+签名明细：主应用 ToolsTangyongshouGzmjz (com.planner.floor.ridge) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Keychain Sharing、App Groups（group.com.shou.yong）、HealthKit
+Error: 签名预检失败（1 项）：主应用 ToolsTangyongshouGzmjz (com.planner.floor.ridge) 描述文件缺少 HealthKit权限（com.apple.developer.healthkit） | 签名明细：主应用 ToolsTangyongshouGzmjz (com.planner.floor.ridge) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Keychain Sharing、App Groups（group.com.shou.yong）、HealthKit

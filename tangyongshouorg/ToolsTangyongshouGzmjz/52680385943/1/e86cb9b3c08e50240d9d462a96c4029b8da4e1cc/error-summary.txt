@@ -1,0 +1,1 @@
+签名预检失败（1 项）：主应用 ToolsTangyongshouGzmjz (com.planner.floor.ridge) 描述文件缺少 HealthKit权限（com.apple.developer.healthkit） | 签名明细：主应用 ToolsTangyongshouGzmjz (com.planner.floor.ridge) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：Keychain Sharing、App Groups（group.com.shou.yong）、HealthKit 
